@@ -1,0 +1,1 @@
+This program is meant to easily track mentor roulettes from the critically acclaimed MMORPG Final Fantasy XIV. I know there are many people who track them via spreadsheets, so I figured I could throw together a program to simplify the process. The main tab allows the addition of duties and roulette experiences, where the second is a simple dashboard.
